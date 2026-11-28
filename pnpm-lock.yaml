@@ -342,8 +342,8 @@ importers:
   apps/animare-shindan:
     dependencies:
       '@neondatabase/serverless':
-        specifier: 1.2.1
-        version: 1.2.1
+        specifier: 1.2.2
+        version: 1.2.2
       '@prisma/adapter-neon':
         specifier: 7.10.1
         version: 7.10.1
@@ -1956,8 +1956,8 @@ packages:
       '@emnapi/core': ^1.7.1 || 2.0.0-beta.2
       '@emnapi/runtime': ^1.7.1 || 2.0.0-beta.2
 
-  '@neondatabase/serverless@1.2.1':
-    resolution: {integrity: sha512-PI2JjuyEFE7oZDTkV/s6WP4KEceCwnjQHClfunhysuIATtvcVTBLdA4UgHTnJo7C0mkK+OZ6U7SV1NDnYa0HgA==}
+  '@neondatabase/serverless@1.2.2':
+    resolution: {integrity: sha512-Zkq+/V9o34IKntqe8c0JMjxQ+MLF/t695x4IXHMKchHk/rn8rqpC1oZ3qouh1UFMDr/nRlrCtSlcsaxTmeclJg==}
     engines: {node: '>=19.0.0'}
 
   '@next/env@16.4.6':
@@ -7999,7 +7999,7 @@ snapshots:
       '@tybys/wasm-util': 0.10.5
     optional: true
 
-  '@neondatabase/serverless@1.2.1': {}
+  '@neondatabase/serverless@1.2.2': {}
 
   '@next/env@16.4.6': {}
 
@@ -8236,7 +8236,7 @@ snapshots:
 
   '@prisma/adapter-neon@7.10.1':
     dependencies:
-      '@neondatabase/serverless': 1.2.1
+      '@neondatabase/serverless': 1.2.2
       '@prisma/driver-adapter-utils': 7.10.1
       postgres-array: 3.0.4
 
