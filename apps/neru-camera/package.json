@@ -45,7 +45,7 @@
     "contentful": "catalog:",
     "lucide-react": "catalog:",
     "next": "catalog:",
-    "pixi-viewport": "7.0.3",
+    "pixi-viewport": "7.1.0",
     "pixi.js": "8.23.0",
     "react": "catalog:",
     "react-dom": "catalog:"
