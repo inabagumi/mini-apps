@@ -48,7 +48,7 @@
   },
   "devDependencies": {
     "@inabagumi/config": "workspace:*",
-    "@next/env": "16.4.6",
+    "@next/env": "16.5.0",
     "@playwright/test": "1.65.2",
     "@serwist/turbopack": "catalog:",
     "@tailwindcss/turbopack": "catalog:",
