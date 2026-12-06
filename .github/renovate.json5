@@ -3,6 +3,10 @@
   extends: ["github>inabagumi/.github//renovate-config/default.json5"],
   packageRules: [
     {
+      matchManagers: ["github-actions"],
+      pinDigests: true,
+    },
+    {
       dependencyDashboardApproval: true,
       matchManagers: ["npm"],
       matchPackageNames: ["@pixi/**", "pixi.js"],
