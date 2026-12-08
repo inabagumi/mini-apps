@@ -36,7 +36,7 @@
     "@prisma/adapter-neon": "7.10.1",
     "@prisma/adapter-pg": "7.10.1",
     "@prisma/client": "7.10.1",
-    "@radix-ui/react-portal": "1.2.2",
+    "@radix-ui/react-portal": "1.2.3",
     "@vercel/analytics": "catalog:",
     "cn": "catalog:",
     "date-fns": "4.4.0",
