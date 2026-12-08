@@ -254,7 +254,7 @@ overrides:
   axios@<0.33.0: ^0.36.0
   effect@<3.22.1: ^3.22.6
   glob@>=9.0.0 <14.0.2: ^14.0.8
-  minimatch@>=7.0.0 <11.0.1: ^11.0.10
+  minimatch@>=7.0.0 <11.0.1: ^11.0.11
   pacote@<21.5.1: ^21.5.1
   postcss-selector-parser@<6.1.5: ^6.1.5
   serialize-javascript@<7.1.3: ^7.1.5
@@ -4881,8 +4881,8 @@ packages:
     resolution: {integrity: sha512-I9jwMn07Sy/IwOj3zVkVik2JTvgpaykDZEigL6Rx6N9LbMywwUSMtxET+7lVoDLLd3O3IXwJwvuuns8UB/HeAg==}
     engines: {node: '>=4'}
 
-  minimatch@11.0.10:
-    resolution: {integrity: sha512-L3/cjhQ5E6lft0VCp/2mO3Ic74RnutKy3rz7iGwp/6w1hKcO262g2rbfacFyw6eBig5OdI0nu5PpuA0/WQs9Tw==}
+  minimatch@11.0.11:
+    resolution: {integrity: sha512-GGZfWn3zoRfFgA8C/jQuw2NYC9NRF8T9NpQARab2t1QDZg5zTnfOMtq/1RzIVv0/L5AAdtEZOguGVfQYCws6bQ==}
     engines: {node: 20 || >=22}
 
   minipass-collect@2.0.1:
@@ -8508,7 +8508,7 @@ snapshots:
   '@tufjs/models@4.1.0':
     dependencies:
       '@tufjs/canonical-json': 2.0.0
-      minimatch: 11.0.10
+      minimatch: 11.0.11
 
   '@turbo/darwin-64@2.11.14':
     optional: true
@@ -9623,7 +9623,7 @@ snapshots:
 
   glob@14.0.8:
     dependencies:
-      minimatch: 11.0.10
+      minimatch: 11.0.11
       minipass: 7.1.3
       path-scurry: 3.0.3
 
@@ -9749,7 +9749,7 @@ snapshots:
 
   ignore-walk@8.0.0:
     dependencies:
-      minimatch: 11.0.10
+      minimatch: 11.0.11
 
   import-fresh@3.3.1:
     dependencies:
@@ -10486,7 +10486,7 @@ snapshots:
 
   min-indent@1.0.1: {}
 
-  minimatch@11.0.10:
+  minimatch@11.0.11:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.0
       brace-expansion: 5.1.2
