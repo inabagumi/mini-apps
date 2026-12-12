@@ -302,10 +302,10 @@ importers:
     dependencies:
       '@vercel/analytics':
         specifier: 'catalog:'
-        version: 2.0.1(next@16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.65.2)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+        version: 2.0.1(next@16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       next:
         specifier: 'catalog:'
-        version: 16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.65.2)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -360,7 +360,7 @@ importers:
         version: 1.2.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@vercel/analytics':
         specifier: 'catalog:'
-        version: 2.0.1(next@16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.65.2)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+        version: 2.0.1(next@16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       cn:
         specifier: 'catalog:'
         version: 0.5.2
@@ -372,7 +372,7 @@ importers:
         version: 1.89.0(@types/react@19.3.3)(react@19.3.1)
       next:
         specifier: 'catalog:'
-        version: 16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.65.2)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       next-mdx-remote:
         specifier: 6.0.0
         version: 6.0.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0)
@@ -390,11 +390,11 @@ importers:
         specifier: 16.5.1
         version: 16.5.1
       '@playwright/test':
-        specifier: 1.65.2
-        version: 1.65.2
+        specifier: 1.66.0
+        version: 1.66.0
       '@serwist/turbopack':
         specifier: 'catalog:'
-        version: 9.6.0(@swc/helpers@0.5.24)(esbuild-wasm@0.28.2)(esbuild@0.28.2)(next@16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.65.2)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(typescript@6.0.3)
+        version: 9.6.0(@swc/helpers@0.5.24)(esbuild-wasm@0.28.2)(esbuild@0.28.2)(next@16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(typescript@6.0.3)
       '@tailwindcss/turbopack':
         specifier: 'catalog:'
         version: 4.3.5
@@ -439,13 +439,13 @@ importers:
     dependencies:
       '@vercel/analytics':
         specifier: 'catalog:'
-        version: 2.0.1(next@16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.65.2)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+        version: 2.0.1(next@16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       lucide-react:
         specifier: 'catalog:'
         version: 1.89.0(@types/react@19.3.3)(react@19.3.1)
       next:
         specifier: 'catalog:'
-        version: 16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.65.2)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -458,7 +458,7 @@ importers:
         version: link:../../packages/config
       '@serwist/turbopack':
         specifier: 'catalog:'
-        version: 9.6.0(@swc/helpers@0.5.24)(esbuild-wasm@0.28.2)(esbuild@0.28.2)(next@16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.65.2)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(typescript@6.0.3)
+        version: 9.6.0(@swc/helpers@0.5.24)(esbuild-wasm@0.28.2)(esbuild@0.28.2)(next@16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(typescript@6.0.3)
       '@tailwindcss/turbopack':
         specifier: 'catalog:'
         version: 4.3.5
@@ -512,10 +512,10 @@ importers:
         version: 1.41.1
       '@vercel/analytics':
         specifier: 'catalog:'
-        version: 2.0.1(next@16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.65.2)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+        version: 2.0.1(next@16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@vercel/speed-insights':
         specifier: 2.1.1
-        version: 2.1.1(next@16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.65.2)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+        version: 2.1.1(next@16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       cn:
         specifier: 'catalog:'
         version: 0.5.2
@@ -530,7 +530,7 @@ importers:
         version: 1.89.0(@types/react@19.3.3)(react@19.3.1)
       next:
         specifier: 'catalog:'
-        version: 16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.65.2)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -600,7 +600,7 @@ importers:
         version: 8.0.5(@types/react@19.3.3)(pixi.js@8.23.0)(react@19.3.1)
       '@vercel/analytics':
         specifier: 'catalog:'
-        version: 2.0.1(next@16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.65.2)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+        version: 2.0.1(next@16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       browser-fs-access:
         specifier: 0.39.0
         version: 0.39.0
@@ -615,7 +615,7 @@ importers:
         version: 1.89.0(@types/react@19.3.3)(react@19.3.1)
       next:
         specifier: 'catalog:'
-        version: 16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.65.2)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       pixi-viewport:
         specifier: 7.1.0
         version: 7.1.0(pixi.js@8.23.0)
@@ -634,7 +634,7 @@ importers:
         version: link:../../packages/config
       '@serwist/turbopack':
         specifier: 'catalog:'
-        version: 9.6.0(@swc/helpers@0.5.24)(esbuild-wasm@0.28.2)(esbuild@0.28.2)(next@16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.65.2)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(typescript@6.0.3)
+        version: 9.6.0(@swc/helpers@0.5.24)(esbuild-wasm@0.28.2)(esbuild@0.28.2)(next@16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(typescript@6.0.3)
       '@tailwindcss/turbopack':
         specifier: 'catalog:'
         version: 4.3.5
@@ -722,7 +722,7 @@ importers:
     devDependencies:
       '@serwist/turbopack':
         specifier: 'catalog:'
-        version: 9.6.0(@swc/helpers@0.5.24)(esbuild-wasm@0.28.2)(esbuild@0.28.2)(next@16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.65.2)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(typescript@6.0.3)
+        version: 9.6.0(@swc/helpers@0.5.24)(esbuild-wasm@0.28.2)(esbuild@0.28.2)(next@16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(typescript@6.0.3)
       '@testing-library/react':
         specifier: 'catalog:'
         version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -740,7 +740,7 @@ importers:
         version: 31.0.1
       next:
         specifier: 'catalog:'
-        version: 16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.65.2)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -773,13 +773,13 @@ importers:
         version: 3.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@vercel/analytics':
         specifier: 'catalog:'
-        version: 2.0.1(next@16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.65.2)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+        version: 2.0.1(next@16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       cn:
         specifier: 'catalog:'
         version: 0.5.2
       next:
         specifier: 'catalog:'
-        version: 16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.65.2)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -2380,8 +2380,8 @@ packages:
       pixi.js: ^8.2.6
       react: '>=19.0.0'
 
-  '@playwright/test@1.65.2':
-    resolution: {integrity: sha512-YCNiTHPXCL7V3SOXfjAW27WcmwhqtInvsSbz8by1nRKZ7n6/GGgZfXtEx2ALLs+yUpiMptPFCT9V4HskTVw8Tg==}
+  '@playwright/test@1.66.0':
+    resolution: {integrity: sha512-P+EWb/ZNUIcVi5ohPAEZaNk1udV7Q+aW+AuQ4P2QKKOrU90AGjBL4TV0zZKNTON7KkEX6i7OQJisgwIqfozbAw==}
     engines: {node: '>=20'}
     hasBin: true
 
@@ -5462,13 +5462,13 @@ packages:
   pkg-types@2.4.0:
     resolution: {integrity: sha512-07Fys7iVx0X6TcviMOgogM1Lk33ZyqOezMnU79S+kffWqwolG/5W9V8EgQSeYCIfFTYVgssRbnH630Oa2+soBA==}
 
-  playwright-core@1.65.2:
-    resolution: {integrity: sha512-aHu9F46Mx5ha9iiB+VLZMUUtex3PBw4am9MHptc0IXaJhz++6YXsH96eEyThwCwMkIUiB8TdZcwXqnb3xKDzmA==}
+  playwright-core@1.66.0:
+    resolution: {integrity: sha512-VjAtmvoI0E5oNYeas7l4sVNybr2Q0fW67YLQGdXQgYvG4YV2DivtSDRaKnVuJuRYhqE6lBs/Mbq7B0FELupSjA==}
     engines: {node: '>=20'}
     hasBin: true
 
-  playwright@1.65.2:
-    resolution: {integrity: sha512-Bfg9lfUnqknFzjWrvz2GMckl656TWYwDHiR+T8MQK1V+Sp1D+ODuxpcsnMQ31BYH+LBiKs6kXRMInesqO8F41w==}
+  playwright@1.66.0:
+    resolution: {integrity: sha512-GG19jftmeefQi14e+ovv4xQP+ZSZubqV7ZMcszvP27vE9Ke2SX/RlwmToHvq+IWCTZnidHuEWgdG3j8tqgwTfg==}
     engines: {node: '>=20'}
     hasBin: true
 
@@ -7957,9 +7957,9 @@ snapshots:
     transitivePeerDependencies:
       - '@types/react'
 
-  '@playwright/test@1.65.2':
+  '@playwright/test@1.66.0':
     dependencies:
-      playwright: 1.65.2
+      playwright: 1.66.0
 
   '@prisma/adapter-neon@7.10.1':
     dependencies:
@@ -8303,7 +8303,7 @@ snapshots:
     transitivePeerDependencies:
       - browserslist
 
-  '@serwist/turbopack@9.6.0(@swc/helpers@0.5.24)(esbuild-wasm@0.28.2)(esbuild@0.28.2)(next@16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.65.2)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(typescript@6.0.3)':
+  '@serwist/turbopack@9.6.0(@swc/helpers@0.5.24)(esbuild-wasm@0.28.2)(esbuild@0.28.2)(next@16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(typescript@6.0.3)':
     dependencies:
       '@serwist/build': 9.6.0(browserslist@4.29.3)(typescript@6.0.3)
       '@serwist/utils': 9.6.0(browserslist@4.29.3)
@@ -8311,7 +8311,7 @@ snapshots:
       '@swc/core': 1.16.13(@swc/helpers@0.5.24)
       browserslist: 4.29.3
       kolorist: 1.8.0
-      next: 16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.65.2)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      next: 16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       semver: 7.8.5
       serwist: 9.6.0(browserslist@4.29.3)(typescript@6.0.3)
@@ -8781,14 +8781,14 @@ snapshots:
     dependencies:
       uncrypto: 0.1.3
 
-  '@vercel/analytics@2.0.1(next@16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.65.2)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
+  '@vercel/analytics@2.0.1(next@16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
     optionalDependencies:
-      next: 16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.65.2)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      next: 16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
 
-  '@vercel/speed-insights@2.1.1(next@16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.65.2)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
+  '@vercel/speed-insights@2.1.1(next@16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
     optionalDependencies:
-      next: 16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.65.2)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      next: 16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
 
   '@vercel/stega@1.1.0': {}
@@ -10724,7 +10724,7 @@ snapshots:
       - '@types/react'
       - supports-color
 
-  next@16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.65.2)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  next@16.5.1(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       '@next/env': 16.5.1
       '@next/safe-image-optimization': 0.0.5
@@ -10744,7 +10744,7 @@ snapshots:
       '@next/swc-linux-x64-musl': 16.5.1
       '@next/swc-win32-arm64-msvc': 16.5.1
       '@next/swc-win32-x64-msvc': 16.5.1
-      '@playwright/test': 1.65.2
+      '@playwright/test': 1.66.0
       sharp: 0.35.6(@types/node@26.6.12)
     transitivePeerDependencies:
       - '@babel/core'
@@ -11074,11 +11074,11 @@ snapshots:
       exsolve: 1.2.0
       pathe: 2.0.3
 
-  playwright-core@1.65.2: {}
+  playwright-core@1.66.0: {}
 
-  playwright@1.65.2:
+  playwright@1.66.0:
     dependencies:
-      playwright-core: 1.65.2
+      playwright-core: 1.66.0
 
   postcss-selector-parser@6.1.6:
     dependencies:
