@@ -214,8 +214,8 @@ catalogs:
       specifier: 0.5.2
       version: 0.5.2
     contentful:
-      specifier: 11.12.10
-      version: 11.12.10
+      specifier: 11.12.11
+      version: 11.12.11
     esbuild-wasm:
       specifier: 0.28.2
       version: 0.28.2
@@ -521,7 +521,7 @@ importers:
         version: 0.5.2
       contentful:
         specifier: 'catalog:'
-        version: 11.12.10(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
+        version: 11.12.11(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
       dedent:
         specifier: 1.7.2
         version: 1.7.2
@@ -609,7 +609,7 @@ importers:
         version: 0.5.2
       contentful:
         specifier: 'catalog:'
-        version: 11.12.10(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
+        version: 11.12.11(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
       lucide-react:
         specifier: 'catalog:'
         version: 1.92.0(@types/react@19.3.4)(react@19.3.1)
@@ -3832,8 +3832,8 @@ packages:
     resolution: {integrity: sha512-4uNgDmAWYqvjQpc/nNQ2GkY/DuyFBivcoPPFFqvT9pWyQqLgxb46gTKdk5sc3YxjLv5tLSDKksRG/OC1uRbktw==}
     engines: {node: '>=22'}
 
-  contentful@11.12.10:
-    resolution: {integrity: sha512-/fUK6ySEZzLhiKFuUAxO7sFXxZeuEGKmhKQFdV/Iikm430up8v85PAkyi1N/dYTBS3l+yww9bfNssWHljExn+g==}
+  contentful@11.12.11:
+    resolution: {integrity: sha512-IgoKrkM0Ne6dUb5oqCFjj/8aZjvN2j3fdvSn0Z12dz/LFbD17agWAr38RIUPFpSFjWRuMCj1WVlojmCbt+magw==}
     engines: {node: '>=18'}
 
   conventional-changelog-angular@9.4.1:
@@ -9218,7 +9218,7 @@ snapshots:
     optionalDependencies:
       '@rollup/rollup-linux-x64-gnu': 4.70.2
 
-  contentful@11.12.10(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0):
+  contentful@11.12.11(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0):
     dependencies:
       '@contentful/content-source-maps': 0.12.3
       '@contentful/rich-text-types': 17.3.0
