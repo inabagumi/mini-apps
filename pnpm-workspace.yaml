@@ -9,7 +9,7 @@ packages:
 catalogMode: prefer
 
 catalog:
-  "@base-ui/react": 1.9.0
+  "@base-ui/react": 1.10.0
   "@serwist/turbopack": 9.6.0
   "@tailwindcss/turbopack": 4.3.5
   "@testing-library/react": 16.3.3
