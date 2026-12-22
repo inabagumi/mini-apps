@@ -259,7 +259,7 @@ overrides:
   postcss-selector-parser@<6.1.5: ^6.1.5
   serialize-javascript@<7.1.3: ^7.1.5
   sharp@<0.35.5: ^0.35.6
-  tar@<8.0.2: ^8.1.10
+  tar@<8.0.2: ^8.1.12
   tinypool@<2.1.2: ^2.1.2
   uuid@<11.1.1: ^11.1.1
 
@@ -5892,8 +5892,8 @@ packages:
     resolution: {integrity: sha512-PLvwBVHOkT+I3o03s88ZTNf9xid1+7kS5qGKxIXUsC8iEfpmvRYCzptLiajDcpbS8tVmMUlAFQk9NdgF1UUQWA==}
     engines: {node: '>=6'}
 
-  tar@8.1.10:
-    resolution: {integrity: sha512-2IlAw0dLp0+kNuJYBrd8mqvIWu7TBJUY3+C0iJW2FvjIKGlzxwVVGN37xrdjvMzCmwxBgDSSYUjJa5LvAvw5Cg==}
+  tar@8.1.12:
+    resolution: {integrity: sha512-4XjYPYgLAbjmPxcXv/3CNUO3aNJ17yVhYGbGLlI7ZUnT9BU8Jy24Vs1+6IhLzx3DGPdTom1SNkuvvXblX4CH2w==}
     engines: {node: '>=22'}
 
   tiny-lru@11.4.7:
@@ -10606,7 +10606,7 @@ snapshots:
       nopt: 9.0.0
       proc-log: 6.1.0
       semver: 7.8.6
-      tar: 8.1.10
+      tar: 8.1.12
       tinyglobby: 0.2.17
       undici: 6.29.2
       which: 6.0.1
@@ -10789,7 +10789,7 @@ snapshots:
       proc-log: 6.1.0
       sigstore: 4.1.1(supports-color@7.2.0)
       ssri: 13.0.1
-      tar: 8.1.10
+      tar: 8.1.12
     transitivePeerDependencies:
       - supports-color
 
@@ -11502,7 +11502,7 @@ snapshots:
 
   tapable@2.3.6: {}
 
-  tar@8.1.10: {}
+  tar@8.1.12: {}
 
   tiny-lru@11.4.7: {}
 
