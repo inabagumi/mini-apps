@@ -40,7 +40,7 @@
     "@base-ui/react": "catalog:",
     "@pixi/react": "8.0.5",
     "@vercel/analytics": "catalog:",
-    "browser-fs-access": "0.39.0",
+    "browser-fs-access": "0.40.0",
     "cn": "catalog:",
     "contentful": "catalog:",
     "lucide-react": "catalog:",
