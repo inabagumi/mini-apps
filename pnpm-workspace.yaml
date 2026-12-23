@@ -17,7 +17,7 @@ catalog:
   "@types/react": 19.3.4
   "@types/react-dom": 19.3.0
   "@vercel/analytics": 2.0.1
-  "@vitejs/plugin-react": 6.3.1
+  "@vitejs/plugin-react": 6.4.0
   cn: 0.5.2
   contentful: 11.12.11
   esbuild-wasm: 0.28.2
