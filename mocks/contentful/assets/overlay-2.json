@@ -1,0 +1,23 @@
+{
+  "id": "overlay-2",
+  "status": "published",
+  "sys": {
+    "createdAt": "2026-02-02T00:00:00.000Z",
+    "updatedAt": "2026-02-02T00:00:00.000Z"
+  },
+  "fields": {
+    "title": {
+      "en-US": "ブルーバック"
+    },
+    "file": {
+      "en-US": {
+        "localFile": "overlay-2.mp4",
+        "fileName": "overlay-2.mp4",
+        "contentType": "video/mp4",
+        "details": {
+          "size": 3793
+        }
+      }
+    }
+  }
+}

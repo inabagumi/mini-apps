@@ -5,32 +5,19 @@ services:
   # A mock server of the Contentful Content Delivery API. See
   # mocks/contentful/README.md for details.
   contentful:
-    # Use the default (Ubuntu-based) variant rather than the Alpine one because
-    # the Alpine variant is only published for linux/amd64 and is slow under
-    # emulation on arm64 hosts such as Apple silicon.
-    image: ghcr.io/wiremock/wiremock:3.13.2-3
+    image: ghcr.io/ykzts/foliolet:v0.1.2
     command:
-      - --port=4000
-      - --enable-stub-cors
-      # Read the fixtures on every request so that changes are reflected
-      # without restarting.
-      - --max-template-cache-entries=0
-      - --disable-banner
-    healthcheck:
-      test:
-        - CMD
-        - wget
-        - --quiet
-        - --output-document=/dev/null
-        - http://localhost:4000/__admin/health
-      interval: 5s
-      timeout: 3s
-      retries: 10
-      start_period: 10s
+      - serve
+      - --seed=/seed
+      - --addr=0.0.0.0:4000
+    environment:
+      # The health check of the image uses port 8080 by default.
+      FOLIOLET_HEALTHCHECK_ADDR: 127.0.0.1:4000
     ports:
       - 127.0.0.1:4000:4000
+    read_only: true
     volumes:
-      - ./mocks/contentful:/home/wiremock:ro
+      - ./mocks/contentful:/seed:ro
 
   # A mock server of the Upstash Redis REST API. See
   # mocks/upstash-redis/README.md for details.

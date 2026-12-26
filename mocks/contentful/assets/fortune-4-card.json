@@ -1,0 +1,27 @@
+{
+  "id": "fortune-4-card",
+  "status": "published",
+  "sys": {
+    "createdAt": "2026-01-04T00:00:00.000Z",
+    "updatedAt": "2026-01-04T00:00:00.000Z"
+  },
+  "fields": {
+    "title": {
+      "en-US": "第4番 カード"
+    },
+    "file": {
+      "en-US": {
+        "localFile": "fortune-4-card.png",
+        "fileName": "fortune-4-card.png",
+        "contentType": "image/png",
+        "details": {
+          "image": {
+            "height": 630,
+            "width": 1200
+          },
+          "size": 4975
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "overlay-2",
+  "contentType": "overlay",
+  "status": "published",
+  "sys": {
+    "createdAt": "2026-02-02T00:00:00.000Z",
+    "updatedAt": "2026-02-02T00:00:00.000Z"
+  },
+  "fields": {
+    "name": {
+      "en-US": "ブルーバック"
+    },
+    "keyColor": {
+      "en-US": "#0000ff"
+    },
+    "media": {
+      "en-US": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Asset",
+          "id": "overlay-2"
+        }
+      }
+    }
+  }
+}

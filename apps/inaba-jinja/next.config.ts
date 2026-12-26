@@ -53,7 +53,7 @@ const nextConfig = defineNextConfig({
         ? [
             {
               hostname: contentfulMockURL.hostname,
-              pathname: `/${process.env.NEXT_PUBLIC_CONTENTFUL_SPACE_ID}/**`,
+              pathname: "/files/**",
               port: contentfulMockURL.port,
               protocol: contentfulMockURL.protocol.slice(0, -1) as
                 | "http"

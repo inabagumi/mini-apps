@@ -1,0 +1,41 @@
+{
+  "id": "fortune-1",
+  "contentType": "fortune",
+  "status": "published",
+  "sys": {
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  "fields": {
+    "number": {
+      "en-US": 1
+    },
+    "blessing": {
+      "en-US": "大吉"
+    },
+    "description": {
+      "en-US": "これはモックの第1番『大吉』のおみくじです。"
+    },
+    "prePaper": {
+      "en-US": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAKCAIAAAAcmWhZAAAACXBIWXMAAAABAAAAAQBPJcTWAAAAEUlEQVR4nGO4EeQLRwwDwQEA96Q6mXslhGUAAAAASUVORK5CYII="
+    },
+    "card": {
+      "en-US": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Asset",
+          "id": "fortune-1-card"
+        }
+      }
+    },
+    "paper": {
+      "en-US": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Asset",
+          "id": "fortune-1-paper"
+        }
+      }
+    }
+  }
+}

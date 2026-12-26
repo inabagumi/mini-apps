@@ -1,0 +1,41 @@
+{
+  "id": "fortune-5",
+  "contentType": "fortune",
+  "status": "published",
+  "sys": {
+    "createdAt": "2026-01-05T00:00:00.000Z",
+    "updatedAt": "2026-01-05T00:00:00.000Z"
+  },
+  "fields": {
+    "number": {
+      "en-US": 5
+    },
+    "blessing": {
+      "en-US": "末吉"
+    },
+    "description": {
+      "en-US": "これはモックの第5番『末吉』のおみくじです。"
+    },
+    "prePaper": {
+      "en-US": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAKCAIAAAAcmWhZAAAACXBIWXMAAAABAAAAAQBPJcTWAAAAEUlEQVR4nGPIdzwARwwDwQEAjiw5gYedmE4AAAAASUVORK5CYII="
+    },
+    "card": {
+      "en-US": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Asset",
+          "id": "fortune-5-card"
+        }
+      }
+    },
+    "paper": {
+      "en-US": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Asset",
+          "id": "fortune-5-paper"
+        }
+      }
+    }
+  }
+}
