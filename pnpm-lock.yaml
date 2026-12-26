@@ -295,8 +295,8 @@ importers:
         specifier: 2.11.17
         version: 2.11.17
       ultracite:
-        specifier: 8.3.2
-        version: 8.3.2(oxfmt@0.84.0)(oxlint@1.99.0)
+        specifier: 8.4.2
+        version: 8.4.2(oxfmt@0.84.0)(oxlint@1.99.0)
 
   apps/774-ink:
     dependencies:
@@ -354,7 +354,7 @@ importers:
         version: 7.10.1
       '@prisma/client':
         specifier: 7.10.1
-        version: 7.10.1(prisma@7.10.1(@types/node@26.6.12)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(magicast@0.5.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3))(typescript@6.0.3)
+        version: 7.10.1(prisma@7.10.1(@types/node@26.6.12)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(magicast@0.6.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3))(typescript@6.0.3)
       '@radix-ui/react-portal':
         specifier: 1.3.1
         version: 1.3.1(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -418,7 +418,7 @@ importers:
         version: 31.3.0
       prisma:
         specifier: 7.10.1
-        version: 7.10.1(@types/node@26.6.12)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(magicast@0.5.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3)
+        version: 7.10.1(@types/node@26.6.12)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(magicast@0.6.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3)
       serwist:
         specifier: 'catalog:'
         version: 9.6.0(browserslist@4.29.3)(typescript@6.0.3)
@@ -4660,8 +4660,8 @@ packages:
   magic-string@1.5.1:
     resolution: {integrity: sha512-moag5MKy0yEu7j9XCuhob2sKCCnflNEAS3hIDi1Pra8zmU+V+A2rLXYzIvibdYWyAXW6ZPhYBMcgGsweR+uEWA==}
 
-  magicast@0.5.5:
-    resolution: {integrity: sha512-UicdXN8zQ3JHlxVq+28afMXPr1z7WNY6+7EJnzTdQWkTAlMLF5fNCCKxJHBQwGaNGR11581EiQmQzx73+MvszA==}
+  magicast@0.6.0:
+    resolution: {integrity: sha512-jykLBkw+79zeD5u2RZX4lNm8JYQ+yiNl9iHd4BYkFLwZp1LQWBebmi9ET4r+O5zxi5ryNorTIjDbLC0oyFw8EQ==}
 
   make-fetch-happen@15.0.6:
     resolution: {integrity: sha512-Je0fLJ0F5atA7F+eIlLzk+Wkcl57JDf4kf+EW8xiP5E31xOQxkIxTbgf1Oi1Lw9tRI9UEMRdI5Vz2xTzoNU1Jw==}
@@ -5815,6 +5815,10 @@ packages:
     resolution: {integrity: sha512-ZbmZM0JCihQN91dWnxoipT2KOEyHqEyfRXUyjuRhW8b/xnqPDoq4gWEVApTVa9db2wN8mmoikgFBbjh71+cGeQ==}
     engines: {node: '>=20'}
 
+  string-width@9.0.0:
+    resolution: {integrity: sha512-2MOboAIRIszVGZVPA2Zqwj0ujd0o+xAZ5y2ft4OcD4kuVQ4phZxq0Sv7YTY8yaDA2CSMXch1EWTkJw+tTJZTzA==}
+    engines: {node: '>=22'}
+
   stringify-entities@4.0.5:
     resolution: {integrity: sha512-jNuI2fNNw5ecxrWmgm90R3iH0Kc/94AQwoQWoSUYphWzvmUA2pjFG34H56Z7Z3FkvH3FpYwwewKAa97oQnPFhw==}
 
@@ -6005,15 +6009,15 @@ packages:
   ufo@1.6.4:
     resolution: {integrity: sha512-JFNbkD1Svwe0KvGi8GOeLcP4kAWQ609twvCdcHxq1oSL8svv39ZuSvajcD8B+5D0eL4+s1Is2D/O6KN3qcTeRA==}
 
-  ultracite@8.3.2:
-    resolution: {integrity: sha512-EoCFjhVhsL+ZvfolH+4WaANWv3FKBdcCRsIBhQXdFYJgPXK5/VHrdon1ai0kFO9kqtbB0QB6SpqQUJo59xeZiw==}
-    engines: {node: ^22.22.2 || >=24.15.0}
+  ultracite@8.4.2:
+    resolution: {integrity: sha512-U+5+QdENURpmp+CwNA9cojYDlIdQmnlVvU8wwCtcB1uhfglJ3aC09ohrw2aVd3RmHcm5ekp+vzfJkygOG70H/w==}
+    engines: {node: '>=22.18.0'}
     hasBin: true
     peerDependencies:
-      '@biomejs/biome': ^2.6.7
+      '@biomejs/biome': ^2.6.11
       eslint: ^10.9.0
       oxfmt: '>=0.71.0 <1'
-      oxlint: ^1.95.0
+      oxlint: ^1.97.0
       prettier: ^3.5.3
       stylelint: ^18.0.0
     peerDependenciesMeta:
@@ -7866,16 +7870,16 @@ snapshots:
 
   '@prisma/client-runtime-utils@7.10.1': {}
 
-  '@prisma/client@7.10.1(prisma@7.10.1(@types/node@26.6.12)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(magicast@0.5.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3))(typescript@6.0.3)':
+  '@prisma/client@7.10.1(prisma@7.10.1(@types/node@26.6.12)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(magicast@0.6.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3))(typescript@6.0.3)':
     dependencies:
       '@prisma/client-runtime-utils': 7.10.1
     optionalDependencies:
-      prisma: 7.10.1(@types/node@26.6.12)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(magicast@0.5.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3)
+      prisma: 7.10.1(@types/node@26.6.12)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(magicast@0.6.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3)
       typescript: 6.0.3
 
-  '@prisma/config@7.10.1(magicast@0.5.5)':
+  '@prisma/config@7.10.1(magicast@0.6.0)':
     dependencies:
-      c12: 3.3.4(magicast@0.5.5)
+      c12: 3.3.4(magicast@0.6.0)
       deepmerge-ts: 8.0.2
       effect: 3.22.6
       empathic: 2.0.0
@@ -8894,7 +8898,7 @@ snapshots:
       node-releases: 2.0.70
       update-browserslist-db: 1.4.0(browserslist@4.29.6)
 
-  c12@3.3.4(magicast@0.5.5):
+  c12@3.3.4(magicast@0.6.0):
     dependencies:
       chokidar: 5.0.0
       confbox: 0.2.4
@@ -8909,7 +8913,7 @@ snapshots:
       pkg-types: 2.4.0
       rc9: 3.1.0
     optionalDependencies:
-      magicast: 0.5.5
+      magicast: 0.6.0
 
   cac@7.1.1: {}
 
@@ -9986,7 +9990,7 @@ snapshots:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  magicast@0.5.5:
+  magicast@0.6.0:
     dependencies:
       '@babel/parser': 7.29.21
       '@babel/types': 7.29.20
@@ -10963,9 +10967,9 @@ snapshots:
     dependencies:
       parse-ms: 4.0.0
 
-  prisma@7.10.1(@types/node@26.6.12)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(magicast@0.5.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3):
+  prisma@7.10.1(@types/node@26.6.12)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(magicast@0.6.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3):
     dependencies:
-      '@prisma/config': 7.10.1(magicast@0.5.5)
+      '@prisma/config': 7.10.1(magicast@0.6.0)
       '@prisma/dev': 0.24.17(typescript@6.0.3)
       '@prisma/engines': 7.10.1
       '@prisma/studio-core': 0.33.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -11438,6 +11442,11 @@ snapshots:
       get-east-asian-width: 1.7.0
       strip-ansi: 7.2.0
 
+  string-width@9.0.0:
+    dependencies:
+      get-east-asian-width: 1.7.0
+      strip-ansi: 7.2.0
+
   stringify-entities@4.0.5:
     dependencies:
       character-entities-html4: 2.1.0
@@ -11595,7 +11604,7 @@ snapshots:
 
   ufo@1.6.4: {}
 
-  ultracite@8.3.2(oxfmt@0.84.0)(oxlint@1.99.0):
+  ultracite@8.4.2(oxfmt@0.84.0)(oxlint@1.99.0):
     dependencies:
       '@clack/prompts': 1.9.0
       cli-truncate: 6.2.1
@@ -11607,12 +11616,12 @@ snapshots:
       find-workspaces: 0.3.1
       jsonc-parser: 3.3.1
       log-update: 8.0.0
-      magicast: 0.5.5
+      magicast: 0.6.0
       npm-run-path: 6.0.0
       nypm: 0.6.12
       resolve.exports: 2.0.4
       semver: 7.8.6
-      string-width: 8.3.0
+      string-width: 9.0.0
       which-command: 0.1.0
       yaml: 2.9.1
       zod: 4.6.7
