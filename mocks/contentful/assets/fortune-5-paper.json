@@ -1,0 +1,27 @@
+{
+  "id": "fortune-5-paper",
+  "status": "published",
+  "sys": {
+    "createdAt": "2026-01-05T00:00:00.000Z",
+    "updatedAt": "2026-01-05T00:00:00.000Z"
+  },
+  "fields": {
+    "title": {
+      "en-US": "第5番 おみくじ"
+    },
+    "file": {
+      "en-US": {
+        "localFile": "fortune-5-paper.png",
+        "fileName": "fortune-5-paper.png",
+        "contentType": "image/png",
+        "details": {
+          "image": {
+            "height": 1080,
+            "width": 508
+          },
+          "size": 4000
+        }
+      }
+    }
+  }
+}

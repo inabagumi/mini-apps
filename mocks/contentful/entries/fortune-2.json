@@ -1,0 +1,41 @@
+{
+  "id": "fortune-2",
+  "contentType": "fortune",
+  "status": "published",
+  "sys": {
+    "createdAt": "2026-01-02T00:00:00.000Z",
+    "updatedAt": "2026-01-02T00:00:00.000Z"
+  },
+  "fields": {
+    "number": {
+      "en-US": 2
+    },
+    "blessing": {
+      "en-US": "中吉"
+    },
+    "description": {
+      "en-US": "これはモックの第2番『中吉』のおみくじです。"
+    },
+    "prePaper": {
+      "en-US": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAKCAIAAAAcmWhZAAAACXBIWXMAAAABAAAAAQBPJcTWAAAAEUlEQVR4nGN4t9oHjhgGggMAWLdLya52oTAAAAAASUVORK5CYII="
+    },
+    "card": {
+      "en-US": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Asset",
+          "id": "fortune-2-card"
+        }
+      }
+    },
+    "paper": {
+      "en-US": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Asset",
+          "id": "fortune-2-paper"
+        }
+      }
+    }
+  }
+}

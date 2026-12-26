@@ -1,0 +1,41 @@
+{
+  "id": "fortune-4",
+  "contentType": "fortune",
+  "status": "published",
+  "sys": {
+    "createdAt": "2026-01-04T00:00:00.000Z",
+    "updatedAt": "2026-01-04T00:00:00.000Z"
+  },
+  "fields": {
+    "number": {
+      "en-US": 4
+    },
+    "blessing": {
+      "en-US": "吉"
+    },
+    "description": {
+      "en-US": "これはモックの第4番『吉』のおみくじです。"
+    },
+    "prePaper": {
+      "en-US": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAKCAIAAAAcmWhZAAAACXBIWXMAAAABAAAAAQBPJcTWAAAAEUlEQVR4nGOIPHAXjhgGggMA129OcTKT8o8AAAAASUVORK5CYII="
+    },
+    "card": {
+      "en-US": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Asset",
+          "id": "fortune-4-card"
+        }
+      }
+    },
+    "paper": {
+      "en-US": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Asset",
+          "id": "fortune-4-paper"
+        }
+      }
+    }
+  }
+}

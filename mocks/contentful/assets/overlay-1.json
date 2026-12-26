@@ -1,0 +1,23 @@
+{
+  "id": "overlay-1",
+  "status": "published",
+  "sys": {
+    "createdAt": "2026-02-01T00:00:00.000Z",
+    "updatedAt": "2026-02-01T00:00:00.000Z"
+  },
+  "fields": {
+    "title": {
+      "en-US": "グリーンバック"
+    },
+    "file": {
+      "en-US": {
+        "localFile": "overlay-1.mp4",
+        "fileName": "overlay-1.mp4",
+        "contentType": "video/mp4",
+        "details": {
+          "size": 3689
+        }
+      }
+    }
+  }
+}

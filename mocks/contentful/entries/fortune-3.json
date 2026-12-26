@@ -1,0 +1,41 @@
+{
+  "id": "fortune-3",
+  "contentType": "fortune",
+  "status": "published",
+  "sys": {
+    "createdAt": "2026-01-03T00:00:00.000Z",
+    "updatedAt": "2026-01-03T00:00:00.000Z"
+  },
+  "fields": {
+    "number": {
+      "en-US": 3
+    },
+    "blessing": {
+      "en-US": "小吉"
+    },
+    "description": {
+      "en-US": "これはモックの第3番『小吉』のおみくじです。"
+    },
+    "prePaper": {
+      "en-US": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAKCAIAAAAcmWhZAAAACXBIWXMAAAABAAAAAQBPJcTWAAAAEUlEQVR4nGOI2hYFRwwDwQEAXeQ4kb68DlIAAAAASUVORK5CYII="
+    },
+    "card": {
+      "en-US": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Asset",
+          "id": "fortune-3-card"
+        }
+      }
+    },
+    "paper": {
+      "en-US": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Asset",
+          "id": "fortune-3-paper"
+        }
+      }
+    }
+  }
+}

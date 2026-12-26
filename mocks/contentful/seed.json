@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "space": "mock",
+  "environment": "master",
+  "locales": [
+    {
+      "code": "en-US",
+      "default": true
+    }
+  ],
+  "contentTypes": [
+    {
+      "id": "fortune",
+      "name": "Fortune",
+      "fields": [
+        {
+          "id": "number",
+          "type": "Number",
+          "required": true
+        },
+        {
+          "id": "blessing",
+          "type": "Text",
+          "required": true
+        },
+        {
+          "id": "description",
+          "type": "Text",
+          "required": true
+        },
+        {
+          "id": "prePaper",
+          "type": "Text",
+          "required": true
+        },
+        {
+          "id": "card",
+          "type": "Link",
+          "linkType": "Asset",
+          "required": true
+        },
+        {
+          "id": "paper",
+          "type": "Link",
+          "linkType": "Asset",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "overlay",
+      "name": "Overlay",
+      "fields": [
+        {
+          "id": "name",
+          "type": "Text",
+          "required": true
+        },
+        {
+          "id": "keyColor",
+          "type": "Text",
+          "required": true
+        },
+        {
+          "id": "media",
+          "type": "Link",
+          "linkType": "Asset",
+          "required": true
+        }
+      ]
+    }
+  ]
+}
