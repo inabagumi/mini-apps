@@ -617,8 +617,8 @@ importers:
         specifier: 'catalog:'
         version: 16.5.3(@babel/core@7.29.21(supports-color@7.2.0))(@playwright/test@1.66.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       pixi-viewport:
-        specifier: 7.1.0
-        version: 7.1.0(pixi.js@8.24.0)
+        specifier: 7.1.1
+        version: 7.1.1(pixi.js@8.24.0)
       pixi.js:
         specifier: 8.24.0
         version: 8.24.0
@@ -5343,8 +5343,8 @@ packages:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
 
-  pixi-viewport@7.1.0:
-    resolution: {integrity: sha512-6CYUDEGImcmbE+kr8+QEBZQdz21nhkWXcKWzWMStWnhx4dqw7aNQEQVcYQ/0LgQamNOjFw7+vXehhwu4mT2ohQ==}
+  pixi-viewport@7.1.1:
+    resolution: {integrity: sha512-1uSKXKSrYG0u8XKwXeknLNv7qVnYGQbRnSE/v8NHLL1ucvNMbEk3PhyR9FpxefivrVK1uKN4meidynYSAB29Hg==}
     peerDependencies:
       pixi.js: '>=8'
 
@@ -10886,7 +10886,7 @@ snapshots:
 
   picomatch@4.0.7: {}
 
-  pixi-viewport@7.1.0(pixi.js@8.24.0):
+  pixi-viewport@7.1.1(pixi.js@8.24.0):
     dependencies:
       pixi.js: 8.24.0
 
