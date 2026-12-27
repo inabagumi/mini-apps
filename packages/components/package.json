@@ -48,7 +48,7 @@
     "jsdom": "catalog:",
     "react": "catalog:",
     "react-dom": "catalog:",
-    "tsdown": "0.23.12",
+    "tsdown": "0.23.13",
     "typescript": "catalog:",
     "vite": "catalog:",
     "vitest": "catalog:"
