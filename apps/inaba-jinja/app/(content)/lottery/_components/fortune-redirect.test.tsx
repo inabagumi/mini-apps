@@ -38,9 +38,11 @@ describe(FortuneRedirect, () => {
       mocks.redirect.mock.lastCall?.[0].idPromise.then(onResolve);
 
     await vi.advanceTimersByTimeAsync(1999);
+
     expect(onResolve).not.toHaveBeenCalled();
 
     await vi.advanceTimersByTimeAsync(1);
+
     expect(onResolve).toHaveBeenCalledExactlyOnceWith("fortune-1");
 
     await idPromise;

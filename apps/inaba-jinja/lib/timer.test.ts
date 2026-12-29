@@ -16,9 +16,11 @@ describe(delay, () => {
     const promise = delay(2).then(onResolve);
 
     await vi.advanceTimersByTimeAsync(1999);
+
     expect(onResolve).not.toHaveBeenCalled();
 
     await vi.advanceTimersByTimeAsync(1);
+
     expect(onResolve).toHaveBeenCalledOnce();
 
     await promise;
@@ -29,9 +31,11 @@ describe(delay, () => {
     const promise = delay().then(onResolve);
 
     await vi.advanceTimersByTimeAsync(999);
+
     expect(onResolve).not.toHaveBeenCalled();
 
     await vi.advanceTimersByTimeAsync(1);
+
     expect(onResolve).toHaveBeenCalledOnce();
 
     await promise;
