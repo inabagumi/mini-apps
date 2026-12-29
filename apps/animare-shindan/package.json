@@ -58,7 +58,7 @@
     "@types/react-dom": "catalog:",
     "esbuild": "0.28.2",
     "jsdom": "catalog:",
-    "prisma": "7.10.1",
+    "prisma": "8.0.1",
     "serwist": "catalog:",
     "tailwindcss": "catalog:",
     "typescript": "catalog:",
