@@ -12,8 +12,10 @@ type Field = HTMLInputElement | HTMLTextAreaElement;
 
 type Status = "failed" | "idle" | "submitting" | "succeeded";
 
-const isFieldName = (name: string): name is FieldName =>
-  fieldNames.some((fieldName) => fieldName === name);
+const isFieldName = (name: string): name is FieldName => {
+  const names: readonly string[] = fieldNames;
+  return names.includes(name);
+};
 
 const getValues = (form: HTMLFormElement): ContactFormValues => {
   const formData = new FormData(form);
