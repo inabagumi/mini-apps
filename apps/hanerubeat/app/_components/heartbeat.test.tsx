@@ -92,12 +92,12 @@ describe(Heartbeat, () => {
 
     fireEvent.click(screen.getByRole("button", { name: UNMUTED_LABEL }));
 
-    expect(audio.muted).toBeTruthy();
+    expect(audio.muted).toBe(true);
     expect(getIcon(MUTED_LABEL)).toBe("volume-off");
 
     fireEvent.click(screen.getByRole("button", { name: MUTED_LABEL }));
 
-    expect(audio.muted).toBeFalsy();
+    expect(audio.muted).toBe(false);
     expect(getIcon(UNMUTED_LABEL)).toBe("volume-up");
     expect(play).toHaveBeenCalledOnce();
   });
