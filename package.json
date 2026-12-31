@@ -38,7 +38,7 @@
     "oxfmt": "0.85.0",
     "oxlint": "1.100.0",
     "turbo": "2.11.18",
-    "ultracite": "8.4.2"
+    "ultracite": "8.4.3"
   },
   "devEngines": {
     "packageManager": {
