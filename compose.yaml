@@ -5,7 +5,7 @@ services:
   # A mock server of the Contentful Content Delivery API. See
   # mocks/contentful/README.md for details.
   contentful:
-    image: ghcr.io/ykzts/foliolet:0.2.0
+    image: ghcr.io/ykzts/foliolet:0.2.2
     command:
       - serve
       - --seed=/seed
