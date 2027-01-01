@@ -295,8 +295,8 @@ importers:
         specifier: 2.11.18
         version: 2.11.18
       ultracite:
-        specifier: 8.4.3
-        version: 8.4.3(oxfmt@0.85.0)(oxlint@1.100.0)
+        specifier: 8.4.4
+        version: 8.4.4(oxfmt@0.85.0)(oxlint@1.100.0)
 
   apps/774-ink:
     dependencies:
@@ -6017,8 +6017,8 @@ packages:
   ufo@1.6.4:
     resolution: {integrity: sha512-JFNbkD1Svwe0KvGi8GOeLcP4kAWQ609twvCdcHxq1oSL8svv39ZuSvajcD8B+5D0eL4+s1Is2D/O6KN3qcTeRA==}
 
-  ultracite@8.4.3:
-    resolution: {integrity: sha512-b/J3VlNLB2kGyMjii39vEgc6DwJwHccMwIxGUsaiaofc8a4AUvS+hO5f+LM8kU+Mr9ob8/VbukJrxpSfoTnK/g==}
+  ultracite@8.4.4:
+    resolution: {integrity: sha512-3Yw51Mg+Cw1vbIs6dvx3fzhr+Y7xmq67sZyhZD4wspHSASzGorZT/KzMvKaqTH4az0JnnJ7Ct+e3zsi1gWBQgw==}
     engines: {node: '>=22.18.0'}
     hasBin: true
     peerDependencies:
@@ -11625,7 +11625,7 @@ snapshots:
 
   ufo@1.6.4: {}
 
-  ultracite@8.4.3(oxfmt@0.85.0)(oxlint@1.100.0):
+  ultracite@8.4.4(oxfmt@0.85.0)(oxlint@1.100.0):
     dependencies:
       '@clack/prompts': 1.9.0
       cli-truncate: 6.2.1
