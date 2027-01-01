@@ -37,7 +37,7 @@
     "lint-staged": "17.7.1",
     "oxfmt": "0.85.0",
     "oxlint": "1.100.0",
-    "turbo": "2.11.18",
+    "turbo": "2.11.19",
     "ultracite": "8.4.4"
   },
   "devEngines": {
